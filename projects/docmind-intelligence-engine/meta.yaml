@@ -1,0 +1,29 @@
+# --- Required ---
+id: 1
+slug: docmind-intelligence-engine
+title: "DocMind Intelligence Engine"
+category: "AI System"
+description: "Enterprise multi-tenant document intelligence and RAG engine built with Java 25, Spring Boot 4, and Spring AI."
+date: "2026-10-22"
+updatedAt: "2026-12-07"
+techStack:
+  - Java 25
+  - Spring Boot 4
+  - Spring AI
+  - PostgreSQL 18
+  - Qdrant
+keywords:
+  - Spring AI multi-tenant RAG
+  - Java 25 document intelligence
+published: true
+
+# --- Optional ---
+features:
+  - "PostgreSQL Schema-per-Tenant isolation"
+  - "Hybrid RAG retrieval with Qdrant"
+githubLink: "https://github.com/pranit-bhangale/docmind-intelligence-engine"
+# demoLink: "https://your-demo-url.com"
+# demoAssets:
+#   image: "./landing.png"
+#   video: "./demo.mp4"
+#   document: "./architecture.pdf"     

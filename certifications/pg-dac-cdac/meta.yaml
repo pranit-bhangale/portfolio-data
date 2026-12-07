@@ -1,0 +1,11 @@
+id: 1
+slug: pg-dac-cdac
+title: "Post Graduation in Advanced Computing (PgDAC)"
+description: "Click to view certificate"
+published: true
+
+# Optional:
+file: "./CDAC.jpeg"     
+aspectRatio: 1.414
+date: "2026-03-01"
+updatedAt: "2026-03-01"

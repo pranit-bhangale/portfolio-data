@@ -1,0 +1,18 @@
+id: 1
+slug: spring-boot-modular-monolith-architecture
+title: "Modular Monolith Architecture with Spring Modulith"
+excerpt: "Build a modular monolith in Java with clear module boundaries. Spring Modulith detects modules from packages, enforces boundaries with verify(), and connects modules through public APIs and events."
+date: "2026-12-08"
+updatedAt: "2026-12-08"
+tags:
+  - Java
+  - Spring Boot
+  - Spring Modulith
+  - Modular Monolith
+  - Software Architecture
+keywords:
+  - Modular monolith architecture
+  - Spring Modulith tutorial
+  - Spring Modulith module boundaries
+  - Spring Boot application events module communication
+published: true

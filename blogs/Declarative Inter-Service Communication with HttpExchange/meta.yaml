@@ -1,0 +1,17 @@
+id: 2
+slug: spring-boot-restclient
+title: "Declarative Inter-Service Communication with HttpExchange and RestClient"
+excerpt: "Replace boilerplate HTTP client code with a single @HttpExchange interface, run it on RestClient, and shield it with Resilience4j retry and circuit breaker."
+date: "2026-12-08"
+updatedAt: "2026-12-08"
+tags:
+  - Java
+  - Spring Boot
+  - HttpExchange
+  - RestClient
+  - Resilience4j
+keywords:
+  - Spring Boot HttpExchange RestClient
+  - Declarative REST client Spring Boot
+  - Resilience4j Retry Circuit Breaker Spring Boot
+published: true

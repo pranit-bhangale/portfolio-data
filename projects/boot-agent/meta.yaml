@@ -1,0 +1,30 @@
+id: 1
+slug: boot-agent
+title: "Boot Agent Platform"
+category: "AI System"
+description: "Modular-monolith Web AI Agent, OAuth 2.1 Authorization Server, MCP Server, and Kafka/ClickHouse trace analytics platform built with Java 25 and Spring Boot 4.2."
+date: "2026-12-06"
+updatedAt: "2026-12-16"
+techStack:
+  - Java 25
+  - Spring Boot 4.2
+  - Spring AI 2.1
+  - Spring Security 7.2
+  - Spring Modulith
+  - Apache Kafka
+  - ClickHouse
+  - OAuth 2.1
+  - MCP
+  - OpenTelemetry
+keywords:
+  - Spring AI MCP server
+  - OAuth 2.1 AI agent platform
+  - Kafka ClickHouse LLM observability
+published: true
+features:
+  - "Audience-scoped RS256 JWT OAuth 2.1 / OIDC Authorization Server"
+  - "RBAC-protected MCP tools, resources, and prompts over Streamable HTTP (/mcp)"
+  - "4-phase guardrails and per-conversation human-in-the-loop (HITL) controls"
+  - "AOP/ThreadLocal JSON turn tracing streamed via Kafka to ClickHouse"
+  - "Dedicated analytics REST API with OpenTelemetry & Actuator observability"
+githubLink: "https://github.com/pranit-bhangale/boot-agent"

@@ -1,0 +1,32 @@
+id: 2
+slug: fraud-safe-digital-banking-system
+title: "Fraud-Safe Digital Banking System"
+category: "Microservices"
+description: "Distributed digital banking platform with 9 Spring Boot microservices, gRPC Saga orchestration, real-time Kafka fraud scoring, RabbitMQ alerts, and an MCP help-desk layer."
+date: "2026-10-30"
+updatedAt: "2026-12-09"
+techStack:
+  - Java 25
+  - Spring Boot 4.2
+  - Spring Cloud
+  - Apache Kafka
+  - RabbitMQ
+  - Redis 8
+  - PostgreSQL 18
+  - gRPC
+  - Resilience4j
+  - Spring AI MCP
+  - Docker Compose
+keywords:
+  - Spring Boot banking microservices
+  - Real-time Kafka fraud detection
+  - Distributed Saga gRPC
+published: true
+features:
+  - "9 domain microservices with Eureka discovery, Config Server, and API Gateway"
+  - "Distributed Saga transaction orchestration with gRPC service communication"
+  - "Real-time Kafka-based transaction fraud scoring pipeline"
+  - "Resilience4j circuit breakers, retries, and RSA JWT / OAuth2 security"
+  - "Asynchronous AMQP / RabbitMQ notification and alert delivery"
+  - "OAuth2-protected Spring AI MCP server (`bank-mcp`) and help-desk client"
+githubLink: "https://github.com/pranit-bhangale/fraud-safe-digital-banking-system"

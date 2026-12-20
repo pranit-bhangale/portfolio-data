@@ -1,0 +1,28 @@
+id: 9
+slug: asynchronous-notification-system
+title: "Asynchronous Notification System"
+category: "Backend System"
+description: "Event-driven notification service built with Java 25, Spring Boot 4.1.2, Spring Cloud Stream (RabbitMQ), PostgreSQL, Flyway, Spring Security, and Testcontainers."
+date: "2026-11-12"
+updatedAt: "2026-12-08"
+techStack:
+  - Java 25
+  - Spring Boot 4.1.2
+  - Spring Cloud Stream
+  - RabbitMQ
+  - PostgreSQL
+  - Flyway
+  - Spring Security
+  - Testcontainers
+keywords:
+  - Spring Cloud Stream RabbitMQ notifications
+  - Java 25 async email notification service
+  - Testcontainers RabbitMQ integration testing
+published: true
+features:
+  - "Decoupled async notification dispatch over Spring Cloud Stream & RabbitMQ"
+  - "Persistent delivery tracking in PostgreSQL with Flyway schema migrations"
+  - "Spring Mail + Thymeleaf templated notification rendering"
+  - "Spring Security, Actuator & Bean Validation built in"
+  - "Automated RabbitMQ integration tests powered by Testcontainers & JUnit 5"
+githubLink: "https://github.com/pranit-bhangale/asynchronous-notification-system"

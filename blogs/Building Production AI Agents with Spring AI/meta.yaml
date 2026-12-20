@@ -1,0 +1,18 @@
+id: 4
+slug: spring-ai-agent-architecture
+title: "Building Production AI Agents with Spring AI"
+excerpt: "Move beyond basic LLM chat calls by designing reliable Spring AI agents with ChatClient, tools, memory, advisors, structured workflows, guardrails, human-in-the-loop controls, and tracing."
+date: "2026-12-20"
+updatedAt: "2026-12-20"
+tags:
+  - Java
+  - Spring Boot
+  - Spring AI
+  - AI Agents
+  - Software Architecture
+keywords:
+  - Spring AI agent architecture
+  - Building AI agents Java Spring Boot
+  - ChatClient orchestrator workers evaluator optimizer
+  - AI agent guardrails human in the loop Spring AI
+published: true

@@ -1,0 +1,25 @@
+id: 10
+slug: api-observability-engine
+title: "API Observability Engine"
+category: "Developer Tool"
+description: "Multi-module Spring Boot 4 starter library with auto-configuration and an embedded React 19 + TypeScript observability UI."
+date: "2026-10-26"
+updatedAt: "2026-11-02"
+techStack:
+  - Java 25
+  - Spring Boot 4.1.1
+  - Maven
+  - React 19
+  - TypeScript
+  - Vite 8
+keywords:
+  - Spring Boot observability starter
+  - Auto-configured API monitoring UI
+  - Java 25 Maven multi-module library
+published: true
+features:
+  - "Clean 5-module Maven layout: core, ui, autoconfigure, starter, and example"
+  - "Drop-in Spring Boot 4 auto-configuration starter (`io.github.pranit`)"
+  - "Bundled React 19 + TypeScript + Vite 8 observability dashboard"
+  - "Reference integration app demonstrating zero-friction setup"
+githubLink: "https://github.com/pranit-bhangale/api-observability-engine"

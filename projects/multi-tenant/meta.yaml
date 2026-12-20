@@ -1,0 +1,32 @@
+id: 3
+slug: multi-tenant
+title: "Multi-Tenant SaaS Platform"
+category: "Full-Stack System"
+description: "Modular multi-tenant backend and admin console built with Java 25, Spring Boot 4.2, Spring Modulith, PostgreSQL, jOOQ, Redis, OpenTelemetry, and React 19."
+date: "2026-12-10"
+updatedAt: "2026-12-17"
+techStack:
+  - Java 25
+  - Spring Boot 4.2
+  - Spring Modulith
+  - PostgreSQL
+  - jOOQ
+  - Spring Data JPA
+  - Flyway
+  - Redis
+  - OpenTelemetry
+  - React 19
+  - TypeScript
+  - Tailwind CSS 4
+keywords:
+  - Spring Modulith multi-tenant
+  - Java 25 jOOQ Flyway
+  - Multi-tenant admin dashboard React
+published: true
+features:
+  - "Modular monolith architecture enforced with Spring Modulith 2.2"
+  - "Dual persistence combining Spring Data JPA, type-safe jOOQ, and Flyway migrations"
+  - "JWT-based Spring Security authentication and Redis caching support"
+  - "Built-in observability with OpenTelemetry, Micrometer context propagation, and Actuator"
+  - "React 19 + Vite 8 + shadcn/ui + Recharts tenant management dashboard"
+githubLink: "https://github.com/pranit-bhangale/multi-tenant"

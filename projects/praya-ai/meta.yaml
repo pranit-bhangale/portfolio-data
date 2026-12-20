@@ -1,0 +1,25 @@
+id: 6
+slug: praya-ai
+title: "Praya AI"
+category: "AI System"
+description: "Personal AI assistant built with Java 25 Virtual Threads, Spring Boot, Spring AI, and Project Reactor featuring two-tier progressive tooling, guardrails, and SSE streaming."
+date: "2026-11-20"
+updatedAt: "2026-11-26"
+techStack:
+  - Java 25
+  - Spring Boot
+  - Spring AI
+  - Project Reactor
+  - SSE
+keywords:
+  - Spring AI personal assistant
+  - Progressive disclosure tool calling
+  - LLM guardrails and rate limiting
+published: true
+features:
+  - "Two-tier progressive tooling separating summaries from deep specs"
+  - "Multi-phase guardrails blocking prompt injection, jailbreaks & secret leaks"
+  - "Layered IP (20 req/60s) and session (5 req/15s) sliding-window rate limiting"
+  - "Token-level SSE streaming with live tool lifecycle events (`STARTED`, `COMPLETED`)"
+  - "Documented with full High-Level Design (HLD) and Low-Level Design (LLD) specs"
+githubLink: "https://github.com/pranit-bhangale/praya-ai"

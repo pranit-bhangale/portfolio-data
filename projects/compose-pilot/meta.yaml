@@ -1,0 +1,25 @@
+id: 7
+slug: compose-pilot
+title: "Compose-Pilot"
+category: "DevOps Tool"
+description: "Production-grade Docker Compose lifecycle controller in Python featuring SHA-256 differential rebuilds, automated health polling, registry push, and a live Rich TUI."
+date: "2026-11-19"
+updatedAt: "2026-12-13"
+techStack:
+  - Python
+  - Docker Compose
+  - Rich TUI
+  - Pytest
+keywords:
+  - Docker Compose CLI controller
+  - SHA-256 differential container build
+  - Python Rich TUI DevOps tool
+published: true
+features:
+  - "Deterministic SHA-256 hashing for compose configs, .env files & build contexts"
+  - "Conditional rebuilds and --force-recreate strictly for dirty services"
+  - "Real-time interactive Rich TUI dashboard with live progress and hotkeys"
+  - "Automated container health polling with automatic log dump on failure"
+  - "Registry tagging & push (GHCR / Docker Hub) with --dry-run and login retry"
+  - "24 unit & integration tests covering CLI, hasher, health, cleaner & registry"
+githubLink: "https://github.com/pranit-bhangale/compose-pilot"

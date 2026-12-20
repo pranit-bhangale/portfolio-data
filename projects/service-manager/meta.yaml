@@ -1,0 +1,23 @@
+id: 8
+slug: service-manager
+title: "Service Manager (Local Process Controller)"
+category: "DevOps Tool"
+description: "Zero-Docker sequential local microservice orchestrator in Python & Rich TUI with HTTP Actuator health gates, animated cooldown barriers, and graceful reverse teardown."
+date: "2026-12-13"
+updatedAt: "2026-12-13"
+techStack:
+  - Python
+  - Rich TUI
+  - YAML
+keywords:
+  - Python local microservice orchestrator
+  - Zero-Docker Spring Boot runner TUI
+  - Sequential service startup health checks
+published: true
+features:
+  - "Strict sequential startup (1 -> N) gated by TCP socket & HTTP health checks"
+  - "Animated 10-second cooldown barrier between consecutive service launches"
+  - "Graceful reverse-order teardown (N -> 1) cleaning full child process trees"
+  - "Rich interactive TUI dashboard, live log streaming & service picker menu"
+  - "Zero Docker overhead running native processes (`gradlew.bat bootRun`, `node`, `python`)"
+githubLink: "https://github.com/pranit-bhangale/service-manager"

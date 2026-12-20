@@ -1,0 +1,18 @@
+id: 3
+slug: spring-ai-mcp-client-server-architecture
+title: "Spring AI MCP Client-Server Architecture"
+excerpt: "Understand how Host, Client, and Server work in Model Context Protocol (MCP) with Spring AI, build a Streamable HTTP server with @McpTool, @McpResource, and @McpPrompt, connect a client, and secure it with OAuth 2.1."
+date: "2026-12-20"
+updatedAt: "2026-12-20"
+tags:
+  - Java
+  - Spring Boot
+  - Spring AI
+  - MCP
+  - Software Architecture
+keywords:
+  - Spring AI MCP client server architecture
+  - Model Context Protocol Streamable HTTP Spring Boot
+  - Spring AI @McpTool @McpResource @McpPrompt
+  - OAuth 2.1 secured MCP server
+published: true
